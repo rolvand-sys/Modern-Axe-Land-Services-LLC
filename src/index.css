@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@source not "../docs";
+@source not "../dist";
+
+:root {
+  /* Primary: Modern Axe Equipment Orange (#F07900 / #C25900 high-contrast) */
+  --cv-primary: #F07900;
+  --cv-primary-dark: #C25900;
+  --cv-primary-ink: #9E4400;
+
+  /* Secondary: Modern Axe Warm Amber & Matte Slate */
+  --cv-accent: #FF9B38;
+  --cv-accent-light: #FFBC7A;
+  --cv-gray: #66615C;
+  --cv-sage: #F07900;
+  --cv-sage-soft: #FFF0E0;
+  --cv-light-green: #FB8C24;
+
+  /* Matte Black & Charcoal Surfaces (matching Modern Axe logo & fleet) */
+  --cv-dark-surface: #121212;
+  --cv-dark-card: #1E1E1E;
+
+  /* Balanced Warm Light Neutral Surfaces */
+  --cv-canvas: #F7F6F4;
+  --cv-surface: #FFFFFF;
+  --cv-border: #E0DBD5;
+  --cv-ink: #1A1918;
+  --cv-muted: #55504B;
+}
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--cv-canvas);
+    color: var(--cv-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-weight: 800;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.wood-grain-band {
+  background-color: var(--cv-dark-surface);
+  background-image:
+    radial-gradient(ellipse at 16% 18%, rgba(240, 121, 0, 0.22) 0%, transparent 56%),
+    radial-gradient(ellipse at 86% 80%, rgba(120, 114, 108, 0.14) 0%, transparent 54%);
+}
+
+@keyframes voiceBar {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.45in;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #1A1918 !important;
+  }
+}

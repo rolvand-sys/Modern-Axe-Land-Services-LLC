@@ -1,0 +1,10 @@
+{
+  "name": "Modern Axe Land Services, LLC",
+  "description": "Modern Axe Land Services, LLC | Land & Lot Clearing, Forestry Mulching, Dumpster Rentals, Tree & Stump Removal, Demolition, Storm Clean-Up & Fencing — Fort Myers & Southwest Florida\n2614 Larmie Street, Fort Myers, FL 33907 · (239) 246-4518 · USDOT 4051861\nLocally Owned & Family-Operated · Serving Lee, Collier, Charlotte, Sarasota, Hendry & Glades Counties",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
